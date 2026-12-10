@@ -1,6 +1,6 @@
 # 杏鲍菇高手
 
-[下载最新版完整包](https://github.com/q454489580-boop/xingbaogu-updates/releases/latest/download/Xingbaogu-v1.3.10.zip) · [版本说明和对应源码](https://github.com/q454489580-boop/xingbaogu-updates/releases)
+[下载最新版完整包](https://github.com/q454489580-boop/xingbaogu-updates/releases/download/v1.3.12/Xingbaogu-v1.3.12.zip) · [版本说明和对应源码](https://github.com/q454489580-boop/xingbaogu-updates/releases)
 
 ## 第一次使用
 
@@ -19,3 +19,6 @@
 每个版本提供 source-版本.zip，包含对应可编辑源码、构建工具、测试和许可证。MaaPetit、MaaFramework 与其他第三方许可保留在包内。旧鱼塘核心仍包含原编译模块，并非全部可从 Python 源码重新构建。
 
 Release 中的 petit-版本.zip、files-版本.json、latest.json 是软件自动更新使用的文件；手动安装请使用上方“完整包”。
+
+
+从 v1.3.12 起，优先下载单个版本补丁，减少网络往返；更新检查优先使用本仓库的 latest.json。完整性校验、断点续传、失败回退及用户数据保留不变。
