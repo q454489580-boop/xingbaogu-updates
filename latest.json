@@ -29,6 +29,12 @@
       "package": "patch-1.3.49-from-1.3.48.zip",
       "size": 3319054,
       "sha256": "c81a90ba2466cdc8556d5178f405602a9e6b598762e15e4dbc42a5e475333859"
+    },
+    "1.3.23": {
+      "from_version": "1.3.23",
+      "package": "patch-1.3.49-from-1.3.23.zip",
+      "size": 8326856,
+      "sha256": "d1321e29e3a82d8942e78ff7453e087d6a91ae2265e12ca4645a37124ad92377"
     }
   }
 }
