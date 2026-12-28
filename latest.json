@@ -1,28 +1,34 @@
 {
   "app_id": "petit-coastal-assistant",
   "protocol": 1,
-  "version": "1.3.43",
-  "notes": "\u674f\u9c8d\u83c7\u9ad8\u624b v1.3.43\n\n- \u65b0\u589e\u300c\u65e5\u5e38\u8f85\u52a9\u300d\uff0c\u96c6\u4e2d\u7ba1\u7406\u8f85\u52a9\u505a\u83dc\u3001\u81ea\u52a8\u5206\u4eab\u548c\u81ea\u52a8\u63a5\u6536\u3002\u5206\u4eab\u6570\u91cf\u586b 0 \u8868\u793a\u5206\u4eab\u5b8c\u4e3a\u6b62\u3002\u63a5\u6536\u65f6\u8bc6\u522b\u5230\u300cF \u6536\u4e0b\u300d\u540e\u81ea\u52a8\u6309 F\u3002\u6309 F11 \u53ef\u505c\u6b62\u4efb\u52a1\u3002\n- \u6d77\u5cb8\u5de1\u903b\u53f3\u680f\u5b8c\u6574\u663e\u793a\u65e5\u5fd7\u3002\u6539\u8fdb\u6e05\u5305\u843d\u811a\u590d\u67e5\u548c\u6362\u4f4d\u91cd\u8bd5\uff0c\u4e22\u5f03\u65f6\u6cbf\u7528\u6e38\u620f\u9ed8\u8ba4\u5168\u9009\uff0c\u51cf\u5c11\u91cd\u590d\u5f39\u7a97\u68c0\u67e5\u9020\u6210\u7684\u505c\u6b65\u3002\n- \u8bbe\u7f6e\u4e2d\u65b0\u589e\u300c\u9000\u51fa\u65f6\u6e05\u7406\u7f13\u5b58\u300d\uff0c\u9ed8\u8ba4\u5f00\u542f\u3002\u6b63\u5e38\u9000\u51fa\u6e05\u7406\u81ea\u52a8\u622a\u56fe\u548c\u6d4f\u89c8\u5668\u4e34\u65f6\u7f13\u5b58\uff0c\u4fdd\u7559\u6e14\u83b7\u65e5\u62a5\u3001\u8bbe\u7f6e\u548c\u82b1\u6735\u8bb0\u5f55\u3002\u9700\u8981\u4fdd\u7559\u622a\u56fe\u65f6\u53ef\u63d0\u524d\u5173\u95ed\u3002\n- \u4f18\u5316\u80cc\u5305\u7ffb\u9875\u3001\u505a\u83dc\u98df\u6750\u8bc6\u522b\u3001\u5206\u4eab\u7b49\u5f85\u548c\u6e14\u83b7\u65e5\u62a5\u5207\u6362\uff0c\u51cf\u5c11\u91cd\u590d\u8ba1\u7b97\u3002\n\n\u8bf7\u5148\u505c\u6b62\u6b63\u5728\u8fd0\u884c\u7684\u4efb\u52a1\uff0c\u518d\u5230\u8bbe\u7f6e\u4e2d\u68c0\u67e5\u66f4\u65b0\u5e76\u5b89\u88c5\u3002",
-  "package": "petit-1.3.43.zip",
-  "size": 241507647,
-  "sha256": "f6047b36c2c3a6ee07546d2ff6f067e000991977a8a7a1f29dd59e028c314d48",
+  "version": "1.3.49",
+  "notes": "\u674f\u9c8d\u83c7\u9ad8\u624b v1.3.49\n\n- \u65b0\u589e\u300c\u4e92\u52a8\u97f3\u6e38\u300d\u3002\u652f\u6301 MIDI\u3001\u672a\u538b\u7f29 MusicXML \u548c TXT \u6570\u5b57\u7b80\u8c31\uff0c\u53ef\u5148\u5728\u672c\u5730\u7ec3\u4e60\uff0c\u518d\u5207\u5230\u6e38\u620f\u7b1b\u5b50\u6f14\u594f\u3002\n- \u652f\u6301\u624b\u52a8\u548c\u5168\u81ea\u52a8\u6f14\u594f\u3002\u4e0b\u843d\u97f3\u7b26\u81ea\u52a8\u5bf9\u9f50\u4e03\u952e\uff0c\u957f\u97f3\u663e\u793a\u6309\u4f4f\u65f6\u957f\u3002\u60ac\u6d6e\u7a97\u80cc\u666f\u900f\u660e\uff0c\u9f20\u6807\u53ef\u4ee5\u7a7f\u900f\u3002\n- \u65b0\u589e\u300c\u6f14\u594f\u8303\u56f4\u300d\u3002\u62d6\u52a8\u8d77\u6b62\u4f4d\u7f6e\u6216\u8f93\u5165\u5206\u79d2\u5373\u53ef\u9009\u6bb5\uff0c\u652f\u6301\u6574\u4f53\u5e73\u79fb\u548c\u6062\u590d\u6574\u9996\u3002\u672c\u5730\u66f2\u5e93\u6309\u6b4c\u66f2\u8bb0\u4f4f\u8303\u56f4\u3002\n- F6 \u5207\u6362\u6a21\u5f0f\uff0cF7 \u6682\u505c\u6216\u7ee7\u7eed\uff0cF8 \u4ece\u9009\u6bb5\u5f00\u5934\u91cd\u6765\uff0cF11 \u505c\u6b62\u3002\n\n\u8bf7\u5148\u505c\u6b62\u4efb\u52a1\uff0c\u518d\u5230\u8bbe\u7f6e\u4e2d\u68c0\u67e5\u66f4\u65b0\u5e76\u5b89\u88c5\u3002\u66f4\u65b0\u4fdd\u7559\u672c\u673a\u66f2\u8c31\u3001\u65e5\u62a5\u548c\u8bbe\u7f6e\u3002\u4e2a\u4eba\u66f2\u5e93\u4e0d\u968f\u516c\u5f00\u66f4\u65b0\u5206\u53d1\uff0c\u53ef\u7528\u300c\u5bfc\u5165\u4e50\u8c31\u300d\u6dfb\u52a0\u81ea\u5df1\u7684\u66f2\u8c31\u3002",
+  "package": "petit-1.3.49.zip",
+  "size": 241596574,
+  "sha256": "0854954d80532b13b3a7f92af07e39fde9f6fe22431f4d0b5c489432b5ae38d5",
   "files_manifest": {
-    "path": "v2/manifests/petit-1.3.43.zip",
-    "size": 1460978,
-    "sha256": "a069e64daccfa02e6b41995ca1766144923dfb09e11ffafb1c161f8752cacb67"
+    "path": "v2/manifests/petit-1.3.49.zip",
+    "size": 1467237,
+    "sha256": "415408dc70cbf77a1e211c695d54e648bbbb7c86b13a4b95bbb9db389d9a1a88"
   },
   "patches": {
+    "1.3.43": {
+      "from_version": "1.3.43",
+      "package": "patch-1.3.49-from-1.3.43.zip",
+      "size": 389628,
+      "sha256": "0aea9045ff88ccbfb88208b796468afac5b16e642b970ac61d6117c804203f24"
+    },
     "1.3.30": {
       "from_version": "1.3.30",
-      "package": "patch-1.3.43-from-1.3.30.zip",
-      "size": 843970,
-      "sha256": "d903693e3170a95a1889d70a57bcdd4e42f89f208ec7755a51a9c41bae72bc06"
+      "package": "patch-1.3.49-from-1.3.30.zip",
+      "size": 932072,
+      "sha256": "dc4b7d467254acd5e7a3a209af8ff83e8309e9c45e669bb73eb80d46367b52c3"
     },
-    "1.3.42": {
-      "from_version": "1.3.42",
-      "package": "patch-1.3.43-from-1.3.42.zip",
-      "size": 557777,
-      "sha256": "254d6c20ac08ab1abb320090275576079a31c61e916f8d5e79d14a78507ee828"
+    "1.3.48": {
+      "from_version": "1.3.48",
+      "package": "patch-1.3.49-from-1.3.48.zip",
+      "size": 3319054,
+      "sha256": "c81a90ba2466cdc8556d5178f405602a9e6b598762e15e4dbc42a5e475333859"
     }
   }
 }
